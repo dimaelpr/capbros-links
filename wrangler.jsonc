@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "links",
+  "compatibility_date": "2025-12-01",
+  "assets": { "directory": "./public", "html_handling": "auto-trailing-slash" },
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [{ "pattern": "links.capbrospr.com", "custom_domain": true }]
+}
