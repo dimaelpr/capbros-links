@@ -13,3 +13,5 @@ Página de enlaces oficiales de CAPBROS PR.
 - Root directory: `/`
 
 La página no requiere base de datos, dependencias de frontend ni variables privadas. Editar `public/index.html` para actualizar enlaces y contenido. El archivo `wrangler.jsonc` configura el Worker existente.
+
+Después de autorizar el repositorio en Cloudflare, un commit en `main` activa el despliegue de producción.
